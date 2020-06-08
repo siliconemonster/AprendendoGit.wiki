@@ -11,3 +11,4 @@
 ### using diff to explain what changes should be made on command line: 
    example: diff -u old_new_file > change.diff
             The ">" generates a new file with the output of the diff -u
+            The generated file is usually referred to as a diff file, or a patch file
