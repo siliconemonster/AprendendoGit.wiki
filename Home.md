@@ -10,4 +10,4 @@
    example: wdiff arrange1.py arrange2.py
 ### using diff to explain what changes should be made on command line: 
    example: diff -u old_new_file > change.diff
-            The ">" expresses that it will save the diff in a new file
+            The ">" generates a new file with the output of the diff -u
