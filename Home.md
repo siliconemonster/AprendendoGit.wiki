@@ -8,3 +8,6 @@
    example: diff -u arrange1.py arrange2.py
 ### wdiff on command line: differentiate two files by highlighting words
    example: wdiff arrange1.py arrange2.py
+### using diff to explain what changes should be made on command line: 
+   example: diff -u old_new_file > change.diff
+            The ">" expresses that it will save the diff in a new file
