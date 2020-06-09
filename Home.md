@@ -32,3 +32,4 @@
 ### **git add -p:** shows patched parts of the file and adds to staged area
 ### **git mv old_file_name new_file_name:** renames or moves a file
 ### **git rm file_name:** deletes a file
+We can use a .gitignore file and write in it which files are going to be ignored by the repository
