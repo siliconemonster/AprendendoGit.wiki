@@ -30,5 +30,5 @@
 ### **git diff:** shows edited parts of the file if not staged yet
 ### **git diff --staged:** shows edited parts of a staged file
 ### **git add -p:** shows patched parts of the file and adds to staged area
-### **git mv old_file_name new_file_name:** renames a file
+### **git mv old_file_name new_file_name:** renames or moves a file
 ### **git rm file_name:** deletes a file
