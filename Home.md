@@ -42,4 +42,4 @@ creates a file and writes in it which other files are going to be ignored by the
 
 ## **Undoing Things**
 ### **git checkout file_name:**
-changes a file back to its earlier commit state
+before commiting, changes a file back to its earlier commit state
