@@ -17,6 +17,7 @@
 
 ## The real git commands:
 
+##First Steps with Git
 ### **git init:** initializes a git repository
 ### **git config --global user.name "[name]":** Sets the name you want attached to your commit transactions
 ### **git config --global user.email "[email address]":** Sets the email you want attached to your commit transactions
@@ -26,6 +27,8 @@
 ### **git log:** shows history log of commits
 ### **git status:** shows the status of a file, if there's any change made ready for adding or commiting
 ### **git config -l:** shows our configurations (user, email, etc)
+
+##Advances Git Interactions
 ### **git commit -a -m 'comment':** if the file already existed and was modified, you can "skip" the staging step. It does both adding and commiting
 ### **git log -p:** produces patch text
 ### **git show object_id:** shows various objects
@@ -35,3 +38,5 @@
 ### **git mv old_file_name new_file_name:** renames or moves a file
 ### **git rm file_name:** deletes a file
 ### **echo file_name > gitignore:** creates a file and writes in it which other files are going to be ignored by the repository
+
+##Undoing Things
