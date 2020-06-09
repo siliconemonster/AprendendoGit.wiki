@@ -18,6 +18,8 @@
 ## The real git commands:
 
 ### **git init:** initializes a git repository
+### **git config --global user.name "[name]":** Sets the name you want attached to your commit transactions
+### **git config --global user.email "[email address]":** Sets the email you want attached to your commit transactions
 ### **git add file_name:** adds a file to the staging area
 ### **git commit:** commits a file to the repository
 ### **git commit -m 'comment':** commits a file to the repository along with comments
