@@ -1,9 +1,11 @@
 ## **GitHub**
-### **git clone [URL]:** 
+### **git clone [URL]:**
 clones the repository from the github to your computer (it creates a directory)
-### **git push:** 
+### **git push:**
 push the changes we've made after commiting to the remote repository on github
-### **git config --global credential.helper.cache:** 
+### **git config --global credential.helper.cache:**
 configures helper so we don't have to type the password every time we interact with the remote repository (lasts for 15 minutes)
-### **git pull:** 
+### **git pull:**
 pulls updates from remote repository
+### **git remote -v:**
+shows the URLs associated with the origin remote
