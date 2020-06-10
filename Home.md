@@ -71,3 +71,5 @@ creates a new branch and switches to it (shortcut)
 deletes a branch 
 ### **git merge [branch name]:** 
 merges the differences from one branch into the current branch
+### **git log --graph --oneline:**
+seeing the commits as a graph with only one line per commit
