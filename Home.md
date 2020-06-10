@@ -70,4 +70,4 @@ creates a new branch and switches to it (shortcut)
 ### **git branch -d [name of branch to be deleted]:**
 deletes a branch 
 ### **git merge [branch name]:** 
-merges the differences from one branch into the master branch
+merges the differences from one branch into the current branch
