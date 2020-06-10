@@ -55,3 +55,6 @@ overwrites the previous commit. BE CAREFUL: IT OVERWRITES THE LAST COMMIT, WHETH
 reverts the change in the latest commit, but the log is not erased, it tells something has been reverted
 ### **git revert [commit id chain]:** 
 reverts the change in the specific commit, but the log is not erased, it tells something has been reverted
+
+## **Branching and Merging**
+### **git init:** 
