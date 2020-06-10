@@ -52,4 +52,4 @@ unstages changes
 ### **git commit --amend:**
 overwrites the previous commit. BE CAREFUL: IT OVERWRITES THE LAST COMMIT, WHETHER IT HAS BEEN MADE BY YOU OR ANYONE ELSE
 ### **git revert:** 
-reverts the change in commit, but the log is not erased, it tells something has been reverted
+reverts the change in the latest commit, but the log is not erased, it tells something has been reverted
