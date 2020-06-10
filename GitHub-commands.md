@@ -23,3 +23,5 @@ merges locally local and remote repositories
 if a new branch was created on the remote repository, and you've pulled it locally, adds this new branch to your local repository
 ### **git remote update:**
 get the contents of remote branches without automatically merging any contents into the local branches
+### **git push -u origin refactor:**
+to push a branch for the first time to a remote repository
