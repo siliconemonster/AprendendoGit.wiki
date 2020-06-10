@@ -6,7 +6,7 @@ push the changes we've made after commiting to the remote repository on github
 ### **git config --global credential.helper.cache:**
 configures helper so we don't have to type the password every time we interact with the remote repository (lasts for 15 minutes)
 ### **git pull:**
-pulls updates from remote repository
+pulls updates from remote repository (merges, unlike fetch)
 ### **git remote -v:**
 shows the URLs associated with the origin remote
 ### **git remote show origin:**
@@ -14,7 +14,7 @@ get more information about the remote
 ### **git branch -r:**
 lists remote branches
 ### **git fetch:**
-sync the data
+sync the data (doesn't merge, unlike pull)
 ### **git log origin/master:**
 shows the log of both local and remote repositories
 ### **git merge origin/master:**
