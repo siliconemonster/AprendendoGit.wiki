@@ -21,3 +21,5 @@ shows the log of both local and remote repositories
 merges locally local and remote repositories
 ### **git checkout [new branch name]:**
 if a new branch was created on the remote repository, and you've pulled it locally, adds this new branch to your local repository
+### **git remote update:**
+get the contents of remote branches without automatically merging any contents into the local branches
