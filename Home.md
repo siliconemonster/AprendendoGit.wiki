@@ -1,1 +1,1 @@
-# Instructions for Git and GitHub# 
+# Instructions for Git and GitHub
