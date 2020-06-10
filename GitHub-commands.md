@@ -27,3 +27,5 @@ get the contents of remote branches without automatically merging any contents i
 to push a branch for the first time to a remote repository
 ### **git rebase branch_name:**
 change the base of the current branch to be branch_name (recommits things and changes linear order) so you can fastforward merge
+### **git push --delete origin branch_name:**
+remove the remote branch
