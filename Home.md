@@ -39,9 +39,12 @@ renames or moves a file
 deletes a file
 ### **echo file_name > gitignore:** 
 creates a file and writes in it which other files are going to be ignored by the repository
+### **git add *:**
+ads every file to the staging area
 
 ## **Undoing Things**
 ### **git checkout file_name:**
-before commiting, changes a file back to its earlier commit state
+before staging, changes a file back to its earlier commit state
 ### **git checkout -p file_name:**
-before commiting, returns individual changes back to its earlier commit state
+before staging, returns individual changes back to its earlier commit state
+### **git reset:** unstages changes
