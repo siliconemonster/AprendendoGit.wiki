@@ -69,3 +69,5 @@ We use it to check out the latest snapshot for both files and for branches
 creates a new branch and switches to it (shortcut)
 ### **git branch -d [name of branch to be deleted]:**
 deletes a branch 
+### **git merge [branch name]:** 
+merges the differences from one branch into the master branch
