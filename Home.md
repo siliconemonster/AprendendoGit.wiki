@@ -45,6 +45,7 @@ ads every file to the staging area
 ## **Undoing Things**
 ### **git checkout file_name:**
 before staging, changes a file back to its earlier commit state
+We use it to check out the latest snapshot for both files and for branches
 ### **git checkout -p file_name:**
 before staging, returns individual changes back to its earlier commit state
 ### **git reset:** 
@@ -57,4 +58,12 @@ reverts the change in the latest commit, but the log is not erased, it tells som
 reverts the change in the specific commit, but the log is not erased, it tells something has been reverted
 
 ## **Branching and Merging**
-### **git init:** 
+### **git branch:** 
+shows the list of all the branches in our repository
+### **git branch [name of new branch]:** 
+creates a new branch
+### **git checkout [name of branch]:** 
+switches to other branch
+We use it to check out the latest snapshot for both files and for branches
+### **git checkout -b [name of new branch]:** 
+creates a new branch and switches to it (shortcut)
