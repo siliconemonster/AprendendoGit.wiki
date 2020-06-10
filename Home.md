@@ -50,4 +50,4 @@ before staging, returns individual changes back to its earlier commit state
 ### **git reset:** 
 unstages changes
 ### **git commit --amend:**
-overwrites the previous commit
+overwrites the previous commit. BE CAREFUL: IT OVERWRITES THE LAST COMMIT, WHETHER IT HAS BEEN MADE BY YOU OR ANYONE ELSE
