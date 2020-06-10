@@ -50,4 +50,4 @@ before staging, returns individual changes back to its earlier commit state
 ### **git reset:** 
 unstages changes
 ### **git commit --amend:**
-Correct the message of the last commit
+Correct the message and the files of the last commit
