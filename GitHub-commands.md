@@ -25,3 +25,5 @@ if a new branch was created on the remote repository, and you've pulled it local
 get the contents of remote branches without automatically merging any contents into the local branches
 ### **git push -u origin new_branch_name:**
 to push a branch for the first time to a remote repository
+### **git rebase branch_name:**
+change the base of the current branch to be branch_name (recommits things and changes linear order) so you can fastforward merge
