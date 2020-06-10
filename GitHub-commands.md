@@ -15,3 +15,7 @@ get more information about the remote
 lists remote branches
 ### **git fetch:**
 sync the data
+### **git log origin/master:**
+shows the log of both local and remote repositories
+### **git merge origin/master:**
+merges locally local and remote repositories
