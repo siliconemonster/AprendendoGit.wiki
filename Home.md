@@ -67,3 +67,5 @@ switches to other branch
 We use it to check out the latest snapshot for both files and for branches
 ### **git checkout -b [name of new branch]:** 
 creates a new branch and switches to it (shortcut)
+### **git branch -d [name of branch to be deleted]:**
+deletes a branch 
