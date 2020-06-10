@@ -47,4 +47,7 @@ ads every file to the staging area
 before staging, changes a file back to its earlier commit state
 ### **git checkout -p file_name:**
 before staging, returns individual changes back to its earlier commit state
-### **git reset:** unstages changes
+### **git reset:** 
+unstages changes
+### **git commit --amend:**
+Correct the message of the last commit
