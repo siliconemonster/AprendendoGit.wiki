@@ -9,3 +9,5 @@ configures helper so we don't have to type the password every time we interact w
 pulls updates from remote repository
 ### **git remote -v:**
 shows the URLs associated with the origin remote
+### **git remote show origin:**
+get more information about the remote
