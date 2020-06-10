@@ -82,4 +82,4 @@ stops the merge and resets the files in the working tree back to the previous co
 ### **git clone [address]:** 
 clones the repository from the github to your computer (it creates a directory)
 ### **git push:** 
-push the changes we've made after commiting to the online repository on github
+push the changes we've made after commiting to the remote repository on github
