@@ -73,3 +73,5 @@ deletes a branch
 merges the differences from one branch into the current branch
 ### **git log --graph --oneline:**
 seeing the commits as a graph with only one line per commit
+### **git merge --abort:** 
+stops the merge and resets the files in the working tree back to the previous commit before the merge ever happened
