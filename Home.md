@@ -39,7 +39,7 @@ renames or moves a file
 deletes a file
 ### **echo file_name > gitignore:** 
 creates a file and writes in it which other files are going to be ignored by the repository
-### **git add (star*) :**
+### **git add (star) :**
 ads every file to the staging area
 
 ## **Undoing Things**
