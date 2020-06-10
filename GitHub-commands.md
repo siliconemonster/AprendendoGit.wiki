@@ -13,3 +13,5 @@ shows the URLs associated with the origin remote
 get more information about the remote
 ### **git branch -r:**
 lists remote branches
+### **git fetch:**
+sync the data
