@@ -11,3 +11,5 @@ pulls updates from remote repository
 shows the URLs associated with the origin remote
 ### **git remote show origin:**
 get more information about the remote
+### **git branch -r:**
+lists remote branches
