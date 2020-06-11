@@ -31,3 +31,7 @@ change the base of the current branch to be branch_name (recommits things and ch
 remove the remote branch
 ### **git rebase --continue:**
 continue rebase after solving conflicts
+
+## **Collaborations on GitHub**
+### **git rebase -i:**
+interactive version of rebase command
