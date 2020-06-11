@@ -34,4 +34,6 @@ continue rebase after solving conflicts
 
 ## **Collaborations on GitHub**
 ### **git rebase -i branch_name:**
-interactive version of rebase command (edit commit message, combine commits, )
+interactive version of rebase command (edit commit message, combine commits)
+### **git push -f:**
+force push
