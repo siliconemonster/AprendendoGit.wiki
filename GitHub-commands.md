@@ -33,5 +33,5 @@ remove the remote branch
 continue rebase after solving conflicts
 
 ## **Collaborations on GitHub**
-### **git rebase -i:**
+### **git rebase -i branch_name:**
 interactive version of rebase command
